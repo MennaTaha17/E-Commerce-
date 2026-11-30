@@ -1,9 +1,15 @@
-import 'package:e_commerce/common/app_colors.dart';
+import 'package:e_commerce/core/app_colors.dart';
 import 'package:flutter/material.dart';
 
 class CustomElevatedButton extends StatelessWidget {
-  const CustomElevatedButton({required this.textButton, super.key});
+  const CustomElevatedButton({
+    required this.textButton,
+    required this.onpressed,
+    super.key,
+  });
   final String textButton;
+  final void Function()? onpressed;
+
   @override
   Widget build(BuildContext context) {
     return SizedBox(
@@ -12,9 +18,11 @@ class CustomElevatedButton extends StatelessWidget {
       child: ElevatedButton(
         style: ElevatedButton.styleFrom(
           backgroundColor: AppColors.white,
-          shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(15)),
+          shape: RoundedRectangleBorder(
+            borderRadius: BorderRadius.circular(15),
+          ),
         ),
-        onPressed: () {},
+        onPressed: onpressed,
         child: Text(
           textButton,
           style: TextStyle(

@@ -1,9 +1,11 @@
-import 'package:e_commerce/view/screens/sign_in_screen.dart';
-import 'package:e_commerce/view/screens/sign_up_screen.dart';
-import 'package:e_commerce/view/screens/splash_screen.dart';
 import 'package:flutter/material.dart';
+import 'core/dependency_inj/dep_inj.dart';
+import 'feature/auth/presentation/screens/login_screen.dart';
+import 'feature/auth/presentation/screens/sign_up_screen.dart';
+import 'feature/auth/presentation/screens/splash_screen.dart';
 
 void main() {
+  configureDependencies();
   runApp(const MyApp());
 }
 
@@ -18,10 +20,10 @@ class MyApp extends StatelessWidget {
       ),
         routes: {
       SplashScreen.routeName: (context) => SplashScreen(),
-          SignInScreen.routeName:(context) => SignInScreen(),
+          LoginScreen.routeName:(context) => LoginScreen(),
           SignUpScreen.routeName:(context) => SignUpScreen()
         },
-      initialRoute: SignInScreen.routeName,
+      initialRoute: LoginScreen.routeName,
     );
   }
 }

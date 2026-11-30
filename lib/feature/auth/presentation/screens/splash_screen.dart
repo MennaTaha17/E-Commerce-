@@ -1,8 +1,8 @@
-import 'package:e_commerce/common/app_colors.dart';
+import 'package:e_commerce/core/app_colors.dart';
 import 'package:flutter/material.dart';
-import 'package:flutter_svg/svg.dart';
 
-import '../../gen/assets.gen.dart';
+import '../../../../gen/assets.gen.dart';
+
 
 class SplashScreen extends StatelessWidget {
   const SplashScreen({super.key});
